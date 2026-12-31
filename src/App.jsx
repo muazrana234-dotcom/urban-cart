@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+﻿import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 
 const products = [
@@ -94,9 +94,9 @@ function App() {
 
     <main id="home">
       <section className="hero container">
-        <div className="hero-copy"><p className="eyebrow"><span></span> THE EVERYDAY, ELEVATED</p><h1>Style that<br/><em>speaks.</em></h1><p className="hero-description">Considered pieces for wherever<br className="desktop-break"/> life takes you.</p><a className="button button-dark" href="#shop">Explore the collection <Icon name="arrow" size={17}/></a><div className="hero-note"><span>01 / 03</span><span className="note-line"></span><span>THE NEW SEASON</span></div></div>
-        <div className="hero-visual"><img src={imageUrl('photo-1539109136881-3be0616acf4b', 1500)} alt="Model wearing a refined neutral outfit in warm evening light"/><div className="hero-image-tag"><span>THE SPRING EDIT</span><span>01 — 25</span></div><div className="hero-side-note">DRESSED FOR THE IN-BETWEEN</div></div>
-        <div className="hero-index">U — 01</div>
+        <div className="hero-copy"><p className="eyebrow"><span></span> THE URBAN CART EDIT · LAHORE</p><h1>Good style.<br/><em>Every day.</em></h1><h2 className="hero-subtitle">Made for the way you move.</h2><p className="hero-description">Easy, considered pieces with a point of view.<br className="desktop-break"/> Discover a wardrobe built to live in.</p><div className="hero-actions"><a className="button button-dark" href="#shop">Explore the collection <Icon name="arrow" size={17}/></a><a className="button hero-secondary" href="#story">Our approach <Icon name="arrow" size={16}/></a></div><div className="hero-note"><span>01</span><span className="note-line"></span><span>THE NEW SEASON EDIT</span></div></div>
+        <div className="hero-visual"><img src={imageUrl('photo-1483985988355-763728e1935b', 2000)} alt="Friends exploring the Urban Cart fashion collection"/><div className="hero-image-tag"><span>FORM / FUNCTION / FEELING</span><span>LAHORE, PK</span></div><div className="hero-side-note">AN EVERYDAY STUDY · NO. 01</div><span className="hero-stamp">UC<br/>/01</span></div>
+        <div className="hero-index">01 / NEW SEASON</div>
       </section>
 
       <section className="category-section container" id="shop"><div className="section-heading"><div><p className="eyebrow">FIND YOUR POINT OF VIEW</p><h2>Shop by category</h2></div><a href="#products" className="text-link">View everything <Icon name="arrow" size={16}/></a></div><div className="category-grid">
@@ -132,3 +132,6 @@ function Checkout({ subtotal, onComplete, onBack }) {
 }
 
 export default App
+
+
+
